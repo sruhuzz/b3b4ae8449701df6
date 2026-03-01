@@ -1,0 +1,8 @@
+Video URL:
+https://sruhuzz.github.io/player/?list=https://raw.githubusercontent.com/sruhuzz/b3b4ae8449701df6/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://sruhuzz.github.io/player/?list=https://raw.githubusercontent.com/sruhuzz/b3b4ae8449701df6/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (New Subtitle): https://user-images.lasyhost.tech/subtitles/2b3d6ae533429e16733a34e49782fa1a.srt
